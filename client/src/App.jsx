@@ -1,5 +1,7 @@
-import './App.css'
-import { BrowserRouter,Routers,Route } from 'react-router-dom'
+
+import reactLogo from './assets/react.svg'
+import viteLogo from '/vite.svg'
+import { BrowserRouter,Route,Routes } from 'react-router-dom'
 import Home from './components/Home'
 import Register from './components/Register'
 import Layuot from './components/Layuot'
@@ -9,13 +11,12 @@ function App() {
 
   return (
         <BrowserRouter>
-                  <Routers>
-                        <Route path="/" element={<Layuot/>} >
-                              <Route element={<Home/>} />
-                              <Route path='/register' element={<Register/>}/>
-                              <Route path='/login' element={<Login/>}/>
-                        </Route>
-                  </Routers>
+            <Routes>
+            <Route path="/" element={<Layuot/>}/>
+            <Route element={<Home/>}/>
+            <Route path='/register' element={<Register/>}/>
+            <Route path='/login' element={<Login/>}/>
+            </Routes>
         </BrowserRouter>
   )
 }
