@@ -1,32 +1,41 @@
 .layuot{
     display: flex;
-    /* flex-direction: column; */
+    gap: 20px;
+    justify-content:center;
+    align-items:center;
+    padding: 50px;
+    
     
 }
 .navlin{
     font-size: 25px;
-    color:rgba(114, 106, 106, 0.753);
-}
-.img
-    display: flex;
+    justify-content:space-between;
+    color: rgb(56, 82, 76);
     
+ 
 }
-.hed{
-  display: flex;
-  justify-content: right;
+.img{
+    display: flex;
+    gap: 200px;
 
-  
-  
-  
 }
+
 
 .mainheader{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #e0dbdbc8;
+    background-color: rgb(179, 236, 255);
+
+    
+
+    
+    
+
+    
+
+    
+    
+    
 }
-.register{
-    display: flex;
-    flex-direction: column;
-}
+

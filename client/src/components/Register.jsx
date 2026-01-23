@@ -1,6 +1,6 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import {useNavigate} from 'react-router-dom'
-
+import './Register.css'
 const Register = () => {
     const navigate = useNavigate();
     const [form,setForm] = useState(
@@ -12,7 +12,7 @@ const Register = () => {
         }
     );
 
-    const handleSubmit = (e) => {
+    const handleSubmit = (e) => {   
         e.preventDefault();
         alert('Пользователь успешно зарегистрирован')
         navigate('/profile')

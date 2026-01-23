@@ -1,11 +1,12 @@
-
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import { BrowserRouter,Route,Routes } from 'react-router-dom'
 import Home from './components/Home'
 import Register from './components/Register'
 import Layuot from './components/Layuot'
 import Login from './components/Login'
+import './App.css'
+
+
+
 
 function App() {
 

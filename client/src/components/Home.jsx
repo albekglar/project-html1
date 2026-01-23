@@ -1,6 +1,6 @@
-import React from 'react'
 
-const Home = ({user}) => {
+
+const Home = () => {
   return (
     <div>
         <h1>Главная страница</h1>
